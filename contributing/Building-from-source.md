@@ -27,4 +27,9 @@ Building on your system may fail due to the causes below:
 
         > export LANG=en_US.utf8
 
+* **Meson encountered an error in file meson.build, [...] Dependency "python3" not found**
+
+    You need to install the python *development* headers, usually a package called `python3-devel` or `python3-dev`.
+
+
 If your problem is not listed, don't worry! Just create a [new issue](https://github.com/libratbag/libratbag/issues) and the *libratbag* team will try to help you.
