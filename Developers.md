@@ -1,12 +1,26 @@
 ## Things to know
 
+**libratbag is not a shared library!** It used to be, these days it's just a static library compiled into `ratbagd` (the DBus daemon) and/or the debugging tools.
+
 Almost everything related to libratbag has to run as root to access the hidraw device nodes, create a DBus service, etc. You **can** work around this by changing permissions but this documentation will just assume you're running as root.
 
 ## ratbagctl vs ratbag-command
 
-These two tools have the same user-visible commandline interface, but work very differently. `ratbag-command` uses libratbag directly through Python's FFI hooks. `ratbagctl` is a tool that interacts with `ratbagd`'s DBus interface and requires `ratbagd` to be running. The special version `ratbagctl.devel` wraps `ratbagctl` and `ratbagd` and starts up a once-off `ratbagd` in the background that's automatically terminated when the tool finishes.
+These two tools have the same user-visible commandline interface, but work very differently. 
+- `ratbag-command` uses libratbag directly through Python's FFI hooks
+- `ratbagctl` is a tool that interacts with `ratbagd`'s DBus interface and requires `ratbagd` to be running.
+    - The special version `ratbagctl.devel` wraps `ratbagctl` and `ratbagd` and starts up a one-off `ratbagd` in the background that terminates when the tool finishes.
 
 Both `ratbagctl` and `ratbag-command` are built from the `tools/ratbagctl.in` file. The `tools/merge_ratbagd.py` script combines each tool with the right backend: `ratbagctl` uses `tools/ratbagd.py` to talk to DBus, `ratbag-command` uses `tools/ratbagc.py` to access the Swig-generated C bindings.
+
+```
+                 [ratbagd.py] ---DBus--- ratbagd - libratbag
+               /                                             \
+[ratbagctl.py]                                                 /dev/input/eventX
+               \                                             /
+                 [ratbagc.py] - [swig bindings] - libratbag
+ 
+```
 
 ## Debugging with `ratbagctl.devel`
 
