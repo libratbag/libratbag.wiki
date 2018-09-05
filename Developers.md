@@ -2,6 +2,12 @@
 
 Almost everything related to libratbag has to run as root to access the hidraw device nodes, create a DBus service, etc. You **can** work around this by changing permissions but this documentation will just assume you're running as root.
 
+## ratbagctl vs ratbag-command
+
+These two tools have the same user-visible commandline interface, but work very differently. `ratbag-command` uses libratbag directly through Python's FFI hooks. `ratbagctl` is a tool that interacts with `ratbagd`'s DBus interface and requires `ratbagd` to be running. The special version `ratbagctl.devel` wraps `ratbagctl` and `ratbagd` and starts up a once-off `ratbagd` in the background that's automatically terminated when the tool finishes.
+
+Both `ratbagctl` and `ratbag-command` are built from the `tools/ratbagctl.in` file. The `tools/merge_ratbagd.py` script combines each tool with the right backend: `ratbagctl` uses `tools/ratbagd.py` to talk to DBus, `ratbag-command` uses `tools/ratbagc.py` to access the Swig-generated C bindings.
+
 ## Debugging with `ratbagctl.devel`
 
 This helper tool is a python wrapper around `ratbagd.devel`, a custom ratbagd that uses the git sha in the dbus name to avoid clashes with the system-wide ratbagd. `ratbagctl.devel` starts that ratbagd, runs the command and terminates it again after. This allows for quick testing without requiring install/restart service cycles.
