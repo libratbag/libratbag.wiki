@@ -10,12 +10,25 @@ Run the following commands to clone *libratbag* and initialize the build:
 
     > git clone https://github.com/libratbag/libratbag.git
     > cd libratbag
-    > meson build --prefix=/usr/
+    > meson builddir
 
 And to build or re-build after code-changes, run:
 
-    > ninja -C build
-    > sudo ninja -C build install
+    > ninja -C builddir
+    > sudo ninja -C builddir install
+
+Everything will be installed into `/usr/local` by default.
+
+To rebuild, simply `rm builddir` and re-run meson and ninja.
+
+### Overwriting the system installation
+If you want to use the git branch as your system installation, **remove your system package first** to avoid any 
+potential heisenbugs. Run meson with `--prefix=/usr` and then proceed normally
+
+    > meson builddir --prefix=/usr
+    > ninja -C builddir
+    > sudo ninja -C builddir install
+
 
 ## What if the build fails
 
@@ -31,5 +44,8 @@ Building on your system may fail due to the causes below:
 
     You need to install the python *development* headers, usually a package called `python3-devel` or `python3-dev`.
 
+* **meson.build:50:0: ERROR: Native dependency 'foo' not found**
+    
+    See [this blog post](https://who-t.blogspot.com/2018/07/meson-fails-with-native-dependency-not-found.html) for advice.
 
 If your problem is not listed, don't worry! Just create a [new issue](https://github.com/libratbag/libratbag/issues) and the *libratbag* team will try to help you.
