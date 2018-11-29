@@ -1,3 +1,7 @@
+If you installed `ratbagd` from your [[system repositories|Installation]], you shouldn't need any of the below. `ratbagd` will start as soon as something requests its DBus interface. Use [piper](https://github.com/libratbag/piper/) as the GUI to interact with ratbagd.
+
+The below is mostly of interest to developers who built from source.
+
 # Simple Usage
 Only one process can own the DBus interface, so to start a new ratbagd, you need to `killall ratbagd` first.
 
