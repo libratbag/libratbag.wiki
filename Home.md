@@ -5,7 +5,7 @@ Welcome to the *libratbag* wiki!
 Please pick from any of the topics below to get started:
 
 * [[installation from system packages|Installation]] or [[installation from source|Building-from-source]]
-* [[running ratbagd|]]
+* [[running ratbagd|Usage]]
 * [[some information for developers|Developers]]
 * [[how to contribute|Contributing]]
 * [[FAQ]]
