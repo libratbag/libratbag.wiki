@@ -1,19 +1,19 @@
-If you installed `ratbagd` from your [[system repositories|Installation]], you shouldn't need any of the below. `ratbagd` will start as soon as something requests its DBus interface. Use [piper](https://github.com/libratbag/piper/) as the GUI to interact with ratbagd.
+If you installed `ratbagd` from your [[system repositories|Installation]], you shouldn't need any of the below. `ratbagd` will start as soon as something requests its D-Bus interface. Use [piper](https://github.com/libratbag/piper/) as the GUI to interact with ratbagd.
 
 The below is mostly of interest to developers who built from source.
 
 # Simple Usage
-Only one process can own the DBus interface, so to start a new ratbagd, you need to `killall ratbagd` first.
+Only one process can own the D-Bus interface, so to start a new ratbagd, you need to `killall ratbagd` first.
 
 ```
 > sudo killall ratbagd # kill any current running daemons
 > sudo /usr/local/bin/ratbagd --verbose
 ```
-ratbagd is now available via DBus, you can use either `ratbagctl` or Piper to interact with it.
+ratbagd is now available via D-Bus, you can use either `ratbagctl` or Piper to interact with it.
 
 # Using `ratbagctl.devel`
 
-`ratbagctl.devel` is the debugging tool for testing. It can be run from the build directory (requiring no installation) and will start a one-shot ratbagd on a custom DBus interface. It won't conflict with any running daemons.
+`ratbagctl.devel` is the debugging tool for testing. It can be run from the build directory (requiring no installation) and will start a one-shot ratbagd on a custom D-Bus interface. It won't conflict with any running daemons.
 
 ```
 > sudo ./builddir/ratbagdctl.devel --verbose info event9
@@ -47,12 +47,12 @@ Profile 0: (active)
   Button: 12 type unknown is mapped to none
 ```
 
-# DBus activation
+# D-Bus activation
 
 ratbag is designed to run as DBus-activated service and installs the required files:
-- `/etc/dbus-1/system.d/org.freedesktop.ratbag1.conf` for the DBus policy
-- `/usr/share/dbus-1/system-services/org.freedesktop.ratbag1.service` for the DBus service file
+- `/etc/dbus-1/system.d/org.freedesktop.ratbag1.conf` for the D-Bus policy
+- `/usr/share/dbus-1/system-services/org.freedesktop.ratbag1.service` for the D-Bus service file
 - `/usr/lib/systemd/system/ratbagd.service` the systemd service file
 
-A DBus-activated service is software that is dynamically started when a process requests interaction with the DBus interface. This means ratbagd is not usually running until you start Piper but once it has started, it stays around.
+A DBus-activated service is software that is dynamically started when a process requests interaction with the D-Bus interface. This means ratbagd is not usually running until you start Piper but once it has started, it stays around.
 
