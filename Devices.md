@@ -26,21 +26,21 @@ supported profiles, the DPI capabilities, the number of buttons, etc...).
 
 These mice are listed as supported by LGS. This suggests onboard profiles and programmable buttons.
 
-| Year | Model                             | Driver | ID   |
+| Year | Model                          | Driver | ID   |
 | ---- | ------------------------------ | ------ | ---- |
 | 2005 | G5                             | 1.0    | c041 |
 | 2005 | G7                             | 1.0    | c51a |
-| 2007 | [G5 2007](../Devices/G5-2007)  | 1.0    | c041 |
-| 2007 | [G9](../Devices/G9)            | 1.0    | c048 |
+| 2007 | [[G5 2007\|G5-2007]]           | 1.0    | c041 |
+| 2007 | [[G9\|G9]]                     | 1.0    | c048 |
 | 2008 | G9x                            | 1.0    | c066 |
-| 2009 | [G500](../Devices/G500)        | 1.0    | c068 |
-| 2010 | [G700](../Devices/G700)        | 1.0    | c06b + c531 |
+| 2009 | [[G500\|G500]]                 | 1.0    | c068 |
+| 2010 | [[G700\|G700]]                 | 1.0    | c06b + c531 |
 | 2011 | G300                           | G300   | c246 |
 | 2012 | G9X: CoD                       | 1.0    | c249 |
-| 2012 | [G600](../Devices/G600)        | G600   | c24a |
-| 2013 | [G500s](../Devices/G500s)      | 1.0    | c24e |
+| 2012 | [[G600\|G600]]                 | G600   | c24a |
+| 2013 | [[G500s\|G500s]]               | 1.0    | c24e |
 | 2013 | G602                           | 2.0    | c537 |
-| 2013 | [G700s](../Devices/G700s)      | 1.0    | c07c + c531 |
+| 2013 | [[G700s\|G700s]]               | 1.0    | c07c + c531 |
 | 2014 | G302                           | 2.0    | c07f |
 | 2014 | G402                           | 2.0    | c07e |
 | 2014 | G502                           | 2.0    | c07d |
