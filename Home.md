@@ -1,6 +1,6 @@
 Welcome to the *libratbag* wiki!
 
-*libratbag* provides a daemon to configure gaming mice with hardware profiles. It consists of a few of components but the only real user-visible component is **ratbagd**, a DBus daemon that provides the API applications can use to configure the mice.
+*libratbag* provides **ratbagd**, a DBus daemon to configure gaming mice with hardware profiles.
 
 Please pick from any of the topics below to get started:
 
