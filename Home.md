@@ -1,5 +1,3 @@
-Welcome to the *libratbag* wiki!
-
 *libratbag* provides **ratbagd**, a DBus daemon to configure gaming mice with hardware profiles.
 
 Please pick from any of the topics below to get started:
