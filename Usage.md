@@ -1,4 +1,4 @@
-If you installed `ratbagd` from your [[system repositories|Installation]], you shouldn't need any of the below. `ratbagd` will start as soon as something requests its D-Bus interface. Use [piper](https://github.com/libratbag/piper/) as the GUI to interact with ratbagd.
+If you installed `ratbagd` from your [[system repositories|Installation]], you shouldn't need any of the below. `ratbagd` will start as soon as something requests its D-Bus interface. Use [piper](https://github.com/libratbag/piper/) as the GUI to interact with ratbagd or [[ratbagctl|ratbagctl]] as commandline debugging tool.
 
 The below is mostly of interest to developers who built from source.
 
