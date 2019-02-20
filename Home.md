@@ -9,7 +9,7 @@ Please pick from any of the topics below to get started:
 * [[FAQ]]
 
 
-## Why "libratbag"?
+## Why is ratbagd called "libratbag"?
 
 The name "libratbag" is a leftover from history, this project originally provided a shared library. Eventually it was merged with the only user of that library, "ratbagd" (the ratbag daemon) and now this daemon is the only visible binary. For the purpose of this project, "libratbag" and "ratbagd" are interchangeable and the difference only matters to those hacking on the code.
 
