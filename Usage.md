@@ -16,7 +16,7 @@ ratbagd is now available via D-Bus, you can use either `ratbagctl` or Piper to i
 `ratbagctl.devel` is the debugging tool for testing. It can be run from the build directory (requiring no installation) and will start a one-shot ratbagd on a custom D-Bus interface. It won't conflict with any running daemons.
 
 ```
-> sudo ./builddir/ratbagdctl.devel --verbose info event9
+> sudo ./builddir/ratbagdctl.devel --verbose event9 info
 
 ```event9 - Logitech G500s Laser Gaming Mouse
                SVG: logitech-g500.svg
