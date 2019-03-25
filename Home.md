@@ -1,4 +1,6 @@
-*libratbag* provides **ratbagd**, a DBus daemon to configure gaming mice with hardware profiles.
+*libratbag* provides **ratbagd**, a DBus daemon to configure gaming mice with hardware profiles. It allows you to configure resolutions, button mappings, LEDs and profiles on [[supported devices|Devices]].
+
+<img src="https://libratbag.github.io/_images/logo.svg" alt="" width="30%" align="right">
 
 Please pick from any of the topics below to get started:
 
