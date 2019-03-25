@@ -17,11 +17,9 @@ And to build or re-build after code-changes, run:
     > ninja -C builddir
     > sudo ninja -C builddir install
 
-Everything will be installed into `/usr/local` by default.
+Everything will be installed into `/usr/local` by default. Note that this also installs the required files for [DBus Activation](https://github.com/libratbag/libratbag/wiki/Usage#d-bus-activation)
 
 To rebuild, simply `rm builddir` and re-run meson and ninja.
-
-The default install of **libratbag** installs the required files for DBus Activation, see [this section](https://github.com/libratbag/libratbag/wiki/Usage#d-bus-activation).
 
 ### Overwriting the system installation
 If you want to use the git branch as your system installation, **remove your system package first** to avoid any 
