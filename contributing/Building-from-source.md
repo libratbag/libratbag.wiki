@@ -21,6 +21,8 @@ Everything will be installed into `/usr/local` by default.
 
 To rebuild, simply `rm builddir` and re-run meson and ninja.
 
+The default install of **libratbag** installs the required files for DBus Activation, see [this section](https://github.com/libratbag/libratbag/wiki/Usage#d-bus-activation).
+
 ### Overwriting the system installation
 If you want to use the git branch as your system installation, **remove your system package first** to avoid any 
 potential heisenbugs. Run meson with `--prefix=/usr` and then proceed normally
