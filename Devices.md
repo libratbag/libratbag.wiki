@@ -99,27 +99,27 @@ can not support those devices in libratbag.
 
 | Model                                 | Owner    |
 | ------------------------------------- | -------- |
-| Etekcity Scroll 6E                    | @bentiss |
-| Etekcity Scroll Alpha                 | @dvdhrm  |
-| Logitech G9                           | @phomes  |
-| Logitech G100s                        | @phomes  |
-| Logitech G300                         | @phomes  |
-| Logitech G303                         | @whot    |
-| Logitech G500                         | @FFY00   |
-| Logitech G500s                        | @whot    |
-| Logitech G400s                        | @phomes  |
-| Logitech G502                         | @bentiss |
-| Logitech G600                         | @bentiss |
-| Logitech G603                         | @FFY00   |
-| Logitech G700                         | @bentiss |
-| Logitech G900                         | @bentiss |
-| Logitech MX Master                    | @bentiss |
-| Logitech T650                         | @whot / @bentiss |
-| Logitech T651                         | @bentiss |
-| Logitech Wireless Touchpad            | @whot / @bentiss |
-| Razer DeathAdder Chroma               | @whot    |
-| Razer Imperator 2012                  | @bentiss |
-| Roccat Kone XTD                       | @whot    |
-| Steelseries Rival 310                 | @FFY00   |
-| Steelseries Sensei 310                | @phomes  |
-| Steelseries Rival 600                 | @ergor   |
+| Etekcity Scroll 6E                    | [@bentiss](https://github.com/@bentiss) |
+| Etekcity Scroll Alpha                 | [@dvdhrm](https://github.com/@dvdhrm)  |
+| Logitech G9                           | [@phomes](https://github.com/@phomes)  |
+| Logitech G100s                        | [@phomes](https://github.com/@phomes)  |
+| Logitech G300                         | [@phomes](https://github.com/@phomes)  |
+| Logitech G303                         | [@whot](https://github.com/@whot)    |
+| Logitech G500                         | [@FFY00](https://github.com/@FFY00)   |
+| Logitech G500s                        | [@whot](https://github.com/@whot)    |
+| Logitech G400s                        | [@phomes](https://github.com/@phomes)  |
+| Logitech G502                         | [@bentiss](https://github.com/@bentiss) |
+| Logitech G600                         | [@bentiss](https://github.com/@bentiss) |
+| Logitech G603                         | [@FFY00](https://github.com/@FFY00)   |
+| Logitech G700                         | [@bentiss](https://github.com/@bentiss) |
+| Logitech G900                         | [@bentiss](https://github.com/@bentiss) |
+| Logitech MX Master                    | [@bentiss](https://github.com/@bentiss) |
+| Logitech T650                         | [@whot](https://github.com/@whot) / [@bentiss](https://github.com/@bentiss) |
+| Logitech T651                         | [@bentiss](https://github.com/@bentiss) |
+| Logitech Wireless Touchpad            | [@whot](https://github.com/@whot) / [@bentiss](https://github.com/@bentiss) |
+| Razer DeathAdder Chroma               | [@whot](https://github.com/@whot)    |
+| Razer Imperator 2012                  | [@bentiss](https://github.com/@bentiss) |
+| Roccat Kone XTD                       | [@whot](https://github.com/@whot)    |
+| Steelseries Rival 310                 | [@FFY00](https://github.com/@FFY00)   |
+| Steelseries Sensei 310                | [@phomes](https://github.com/@phomes)  |
+| Steelseries Rival 600                 | [@ergor](https://github.com/@ergor)   |
