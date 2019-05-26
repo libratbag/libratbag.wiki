@@ -122,4 +122,3 @@ can not support those devices in libratbag.
 | Roccat Kone XTD                       | [@whot](https://github.com/whot)    |
 | Steelseries Rival 310                 | [@FFY00](https://github.com/FFY00)   |
 | Steelseries Sensei 310                | [@phomes](https://github.com/phomes)  |
-| Steelseries Rival 600                 | [@ergor](https://github.com/ergor)   |
