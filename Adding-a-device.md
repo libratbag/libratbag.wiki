@@ -2,7 +2,15 @@ You need to create a device file for the device. The device files are stored in 
 
 See the [example device file](https://github.com/libratbag/libratbag/blob/master/data/devices/device.example).
 
-Run `lsusb` to get a list of connected USB devices along with their identifiers.
+Run `lsusb` to get a list of connected USB devices along with their identifiers. For example, a Logitech G500s looks like this:
+```
+$  lsusb
+...
+Bus 002 Device 015: ID 046d:c24e Logitech, Inc. G500s Laser Gaming Mouse
+...
+```
+
+For the `device` files you'll need the `046d:c24e` part (vendor:product) and the bustype, in this case "usb".
 
 To get more information about a specific device use the `-d` option along with the device identifier and the `--verbose` option. If you want to retrieve all information then you need to run it privileged.
 
