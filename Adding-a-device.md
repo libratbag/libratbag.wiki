@@ -8,6 +8,16 @@ To get more information about a specific device use the `-d` option along with t
 
     sudo lsusb -d 195d:2030 --verbose
 
+# Logitech devices
+
+Logitech uses the HID++ protocol for almost all of its devices. This protocol comes in 2 versions, HID++ 1.0 and HID++ 2.0 for anything newer than ~2012. Adding Logitech devices is usually quite simple. Example devices are:
+- HID++ 1.0: [Logitech G9](https://github.com/libratbag/libratbag/blob/master/data/devices/logitech-g9.device)
+- HID++ 2.0: [Logitech G900](https://github.com/libratbag/libratbag/blob/master/data/devices/logitech-g900.device)
+
+Add a data file like this to your `device` directory (`/usr/shae/libratbag/devices/`) and run `ratbagctl list`. If the device shows up, you've won. Run `ratbagctl info` to test for features, chances are most everything works.
+
+Of course, this is hardware so things aren't as simple. HID++ 2.0 keeps getting extended in a backwards-compatible way but newer devices may have features not yet implemented in libratbag. And some devices require special treatment. These devices need to be reverse-engineered.
+
 # Protocol
 If the device doesn't use an existing protocol that libratbag already supports, then you need to reverse engineer the protocol and implement support for it.
 
