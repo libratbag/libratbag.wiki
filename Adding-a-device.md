@@ -1,4 +1,6 @@
-You need to create a device file for the device. The device files are stored in the `/data/devices/` directory.
+There are two ways of adding support for a device:
+- **if the protocol is already supported** by libratbag, you need to add a `.device` file. These are stored in the [`/data/devices/`](https://github.com/libratbag/libratbag/tree/master/data/devices)  directory in git.
+- **if the protocol is not yet supported**, the protocol needs to be implemented first, possibly reverse-engineered. Then you can add a device file.
 
 See the [example device file](https://github.com/libratbag/libratbag/blob/master/data/devices/device.example).
 
