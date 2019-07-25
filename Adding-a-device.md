@@ -24,7 +24,7 @@ Logitech uses the HID++ protocol for almost all of its devices. This protocol co
 - HID++ 1.0: [Logitech G9](https://github.com/libratbag/libratbag/blob/master/data/devices/logitech-g9.device)
 - HID++ 2.0: [Logitech G900](https://github.com/libratbag/libratbag/blob/master/data/devices/logitech-g900.device)
 
-Add a data file like this to your `device` directory (`/usr/shae/libratbag/devices/`) and run `ratbagctl list`. If the device shows up, you've won. Run `ratbagctl info` to test for features, chances are most everything works.
+Add a data file like this to your `device` directory (`/usr/share/libratbag/devices/`) and run `ratbagctl list`. If the device shows up, you've won. Run `ratbagctl info` to test for features, chances are most everything works.
 
 Of course, this is hardware so things aren't as simple. HID++ 2.0 keeps getting extended in a backwards-compatible way but newer devices may have features not yet implemented in libratbag. And some devices require special treatment. These devices need to be reverse-engineered.
 
