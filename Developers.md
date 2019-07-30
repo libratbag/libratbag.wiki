@@ -54,7 +54,7 @@ Appending `-v`, `-vv`, `-vvv` etc. passes down the verbosity level to ratbagd an
 
 As mentioned above, `ratbagd.devel` is a version of `ratbagd` that uses the DBus name `org.freedesktop.ratbag_devel1`. Usually `ratbagd.devel` is started by `ratbagctl.devel` and terminated again. But you can start up `ratbagd.devel` manually and connect to this instance. This is useful when `ratbagd` needs to be run through gdb.
 
-    > sudo ./build/ratbagdd.devel --verbose=raw
+    > sudo ./build/ratbagd.devel --verbose=raw
     # in another terminal
     > sudo ./build/ratbagctl.devel --use-existing-ratbagd list
     event20:   Logitech Gaming Mouse G303      
