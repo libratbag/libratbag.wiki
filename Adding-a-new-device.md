@@ -35,7 +35,7 @@ ratbag debug: New device: ELAN Touchscreen
 ratbag debug: Using data directory '/usr/share/libratbag'
 ratbag debug: No data file found for 04f3:0224
 ```
-We see three devices, our mouse, the receiver device and a touchscreen that happens to be in this system. The one we want is the first one. 
+We see three devices, our mouse, the receiver device and a touchscreen that happens to be in this system. The one we want is the first one. Note that the receiver (`c52b`) shows up as well but we don't talk to that one, we expect the kernel to handle those.
 
 Looks like we need a data file, so let's do that:
 
