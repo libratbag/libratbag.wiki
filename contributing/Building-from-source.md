@@ -4,6 +4,27 @@ If your distributor doesn't provide *libratbag* or you want to stay bleeding edg
 
 The *libratbag* project uses the [meson build system](http://mesonbuild.com) which in turn uses [ninja](https://ninja-build.org) to invoke the compiler. Beside these two build systems *libratbag* relies on additional dependencies. Learn [here](http://mesonbuild.com/Getting-meson.html) how to obtain *meson*.
 
+## Dependencies
+
+To compile *libratbag* you will need the following dependencies, apart from the build system:
+  - [swig](http://www.swig.org)
+  - [GLib](https://wiki.gnome.org/Projects/GLib)
+  - [JsonGlib](https://wiki.gnome.org/Projects/JsonGlib)
+  - [libudev.so](https://www.github.com/systemd/systemd) (provided by systemd; note that we only depend on this shared library, not on systemd itself)
+  - [libunistring](http://www.gnu.org/software/libunistring)
+  - [Python](http://www.python.org)
+  - [python-evdev](https://python-evdev.readthedocs.io/en/latest)
+
+Optional dependencies:
+  - [Linux](https://www.kernel.org) >= 5.2 for Logitech wireless devices
+  - [sphinx](http://www.sphinx-doc.org) and [sphinx_rdt_theme](https://github.com/rtfd/sphinx_rtd_theme) for generating documentation
+
+You will also need some other dependencies if you want to run the test suite:
+  - [check](https://libcheck.github.io/check)
+  - [PyGObject](https://wiki.gnome.org/Projects/PyGObject)
+  - [lxml](https://lxml.de)
+  - [valgrind](http://valgrind.org)
+
 ## Compiling
 
 Run the following commands to clone *libratbag* and initialize the build:
