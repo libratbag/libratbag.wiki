@@ -2,7 +2,11 @@
 For a quick check which devices are currently supported, see [our device files](https://github.com/libratbag/libratbag/tree/master/data/devices).
 
 ## My device isn't supported yet, will it be?
-Depends, largely on **your** efforts because it may require reverse-engineering the driver. Start at [[Developers]] and go down the rabbit hole from there.
+Most vendors use a custom protocol to change settings on their device. Few vendors make that protocol available to the free software community. Thus, device support depends on the users of those devices to reverse-engineer the drivers and add them to libratbag.
+
+Please don't file a bug asking for a 'random' device to be added. What you are asking for is that someone else spends time and effort to guess a binary protocol for a device that they don't have. This simply won't happen.
+
+If you want a device to be added, it depends on **your** efforts because it may require reverse-engineering the driver. Start at [[Developers]] and go down the rabbit hole from there.
 
 ## Building and installing libratbag
 See [[Building from source|Building-from-source]] for a comprehensive step-by-step guide.
