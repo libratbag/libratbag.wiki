@@ -3,3 +3,4 @@
   * [[ratbagctl]]
 * **[[Devices|Devices]]**
 * **[[Contributing|Contributing]]**
+* **[[FAQ]]**
