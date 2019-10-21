@@ -107,11 +107,10 @@ can not support those devices in libratbag.
 | Logitech G303                         | [@whot](https://github.com/whot)    |
 | Logitech G305                         | [@FFY00](https://github.com/FFY00)   |
 | Logitech G402                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech G500                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech G502                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech G500s                        | [@whot](https://github.com/whot)    |
 | Logitech G400s                        | [@phomes](https://github.com/phomes)  |
-| Logitech G502                         | [@bentiss](https://github.com/bentiss) |
+| Logitech G500                         | [@FFY00](https://github.com/FFY00)   |
+| Logitech G500s                        | [@whot](https://github.com/whot)    |
+| Logitech G502                         | [@bentiss](https://github.com/bentiss) / [@FFY00](https://github.com/FFY00) |
 | Logitech G600                         | [@bentiss](https://github.com/bentiss) |
 | Logitech G602                         | [@FFY00](https://github.com/FFY00)   |
 | Logitech G603                         | [@FFY00](https://github.com/FFY00)   |
