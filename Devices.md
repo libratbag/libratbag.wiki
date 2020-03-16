@@ -100,41 +100,46 @@ can not support those devices in libratbag.
 | Model                                 | Owner    |
 | ------------------------------------- | -------- |
 | Etekcity Scroll 6E                    | [@bentiss](https://github.com/bentiss) |
-| Etekcity Scroll Alpha                 | [@dvdhrm](https://github.com/dvdhrm)  |
-| Logitech G9                           | [@phomes](https://github.com/phomes)  |
-| Logitech G100s                        | [@phomes](https://github.com/phomes)  |
-| Logitech G300                         | [@phomes](https://github.com/phomes)  |
-| Logitech G303                         | [@whot](https://github.com/whot)    |
-| Logitech G305                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech G402                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech G400s                        | [@phomes](https://github.com/phomes)  |
-| Logitech G500                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech G500s                        | [@whot](https://github.com/whot)    |
+| Etekcity Scroll Alpha                 | [@dvdhrm](https://github.com/dvdhrm)   |
+| Logitech G Powerplay                  | [@FFY00](https://github.com/FFY00)     |
+| Logitech G9                           | [@phomes](https://github.com/phomes)   |
+| Logitech G100s                        | [@phomes](https://github.com/phomes)   |
+| Logitech G300                         | [@phomes](https://github.com/phomes)   |
+| Logitech G303                         | [@whot](https://github.com/whot)       |
+| Logitech G305                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech G402                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech G400s                        | [@phomes](https://github.com/phomes)   |
+| Logitech G500                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech G500s                        | [@whot](https://github.com/whot)       |
 | Logitech G502                         | [@bentiss](https://github.com/bentiss) / [@FFY00](https://github.com/FFY00) |
+| Logitech G513                         | [@FFY00](https://github.com/FFY00)     |
 | Logitech G600                         | [@bentiss](https://github.com/bentiss) |
-| Logitech G602                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech G603                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech G604                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech G703                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech G703 Hero                    | [@FFY00](https://github.com/FFY00)   |
+| Logitech G602                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech G603                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech G604                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech G613                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech G703                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech G703 Hero                    | [@FFY00](https://github.com/FFY00)     |
 | Logitech G700                         | [@bentiss](https://github.com/bentiss) |
+| Logitech G815                         | [@FFY00](https://github.com/FFY00)     |
 | Logitech G900                         | [@bentiss](https://github.com/bentiss) / [@FFY00](https://github.com/FFY00) |
-| Logitech G903                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech G Pro Wireless               | [@FFY00](https://github.com/FFY00)   |
-| Logitech M325c                        | [@FFY00](https://github.com/FFY00)   |
-| Logitech M570                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech M705                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech M720                         | [@FFY00](https://github.com/FFY00)   |
-| Logitech MX Ergo                      | [@FFY00](https://github.com/FFY00)   |
+| Logitech G903                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech G915                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech G Pro Wireless               | [@FFY00](https://github.com/FFY00)     |
+| Logitech M325c                        | [@FFY00](https://github.com/FFY00)     |
+| Logitech M570                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech M705                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech M720                         | [@FFY00](https://github.com/FFY00)     |
+| Logitech MX Ergo                      | [@FFY00](https://github.com/FFY00)     |
 | Logitech MX Master                    | [@bentiss](https://github.com/bentiss) |
-| Logitech MX Master 3                  | [@FFY00](https://github.com/FFY00)   |
-| Logitech MX Verical                   | [@FFY00](https://github.com/FFY00)   |
-| Logitech MX518 2018                   | [@FFY00](https://github.com/FFY00)   |
+| Logitech MX Master 3                  | [@FFY00](https://github.com/FFY00)     |
+| Logitech MX Verical                   | [@FFY00](https://github.com/FFY00)     |
+| Logitech MX518 2018                   | [@FFY00](https://github.com/FFY00)     |
 | Logitech T650                         | [@whot](https://github.com/whot) / [@bentiss](https://github.com/bentiss) |
 | Logitech T651                         | [@bentiss](https://github.com/bentiss) |
 | Logitech Wireless Touchpad            | [@whot](https://github.com/whot) / [@bentiss](https://github.com/bentiss) |
-| Razer DeathAdder Chroma               | [@whot](https://github.com/whot)    |
+| Razer DeathAdder Chroma               | [@whot](https://github.com/whot)       |
 | Razer Imperator 2012                  | [@bentiss](https://github.com/bentiss) |
-| Roccat Kone XTD                       | [@whot](https://github.com/whot)    |
-| Steelseries Rival 310                 | [@FFY00](https://github.com/FFY00)   |
-| Steelseries Sensei 310                | [@phomes](https://github.com/phomes)  |
+| Roccat Kone XTD                       | [@whot](https://github.com/whot)       |
+| Steelseries Rival 310                 | [@FFY00](https://github.com/FFY00)     |
+| Steelseries Sensei 310                | [@phomes](https://github.com/phomes)   |
