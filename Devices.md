@@ -86,13 +86,72 @@ can not support those devices in libratbag.
 
 ## Steelseries devices
 
-| Year | Model               | Protocol Version | ID   |
-| ---- | ------------------- | ---------------- | ---- |
-| 2012 | Sensei Raw          | 1                | 1369 |
-| 2012 | Kinzu V2            | 1                | 1378 |
-| 2018 | Rival 310           | 2                | 1720 |
-| 2018 | Sensei 310          | 2                | 1722 |
-| 2018 | Rival 600           | 3                | 1724 |
+| Year | Model                        | Protocol Version | ID
+| ---- | ---------------------------- | ---------------- | ----
+|      | Rival 150                    | ?                | 0472
+|      | Rival 160                    | ?                | 0475
+|      | Sensei (dark edg)            | ?                | 1356
+|      | Sensei (dark snake)          | ?                | 1358
+|      | Sensei                       | ?                | 1361
+|      | Diablo III Mouse             | ?                | 1362
+| 2012 | Sensei [RAW]                 | 1                | 1369
+|      | MLG Sensei                   | ?                | 136B
+|      | Guild Wars 2                 | ?                | 136D
+|      | Black Ops II                 | ?                | 136F
+|      | Kinzu V2                     | 1                | 1378
+|      | Sensei Wireless              | ?                | 137C
+|      | Sensei Wireless              | ?                | 137E
+|      | World of Tanks               | ?                | 1380
+|      | Rival                        | ?                | 1384
+|      | Rival (team IG)              | ?                | 1384
+|      | The Sims 4                   | ?                | 1386
+|      | Kinzu v3                     | ?                | 1388
+|      | Heroes of the Storm          | ?                | 1390
+|      | Dota 2                       | ?                | 1392
+|      | CS:GO                        | ?                | 1394
+|      | Rival 700                    | ?                | 1700
+|      | Rival 100                    | ?                | 1702
+|      | Rival 95 (PC BANG)           | ?                | 1704
+|      | Rival 95                     | ?                | 1706
+|      | Rival 95 MSI Edition         | ?                | 1707
+|      | Rival 100                    | ?                | 1708
+|      | Rival 50 MSI Edition         | ?                | 1709
+|      | Rival 100                    | ?                | 170A
+|      | Dota 2 (retail)              | ?                | 170B
+|      | Dota 2 (Lenovo)              | ?                | 170C
+|      | Rival 500                    | ?                | 170E
+|      | Rival 300                    | ?                | 1710
+|      | Fallout® 4                   | ?                | 1712
+|      | Predator Gaming Mouse        | ?                | 1714
+|      | CS:GO (stm32)                | ?                | 1716
+|      | OMEN Mouse                   | ?                | 1718
+|      | CS:GO (Hyperbeast)           | ?                | 171A
+|      | Rival 300 Evil Geniuses      | ?                | 171C
+|      | Rival 310 CS:GO Howl Edition | ?                | 171E
+| 2018 | Rival 310                    | 2                | 1720
+| 2018 | Sensei 310                   | 2                | 1722
+| 2018 | Rival 600                    | 2                | 1724
+|      | Rival 650 Wireless           | ?                | 1726
+|      | Rival 110                    | ?                | 1729
+|      | Rival 650 Wireless           | ?                | 172B
+|      | Dota 2 Rival 600             | ?                | 172E
+|      | Rival 710                    | ?                | 1730
+|      | Rival 310 PUBG Edition       | ?                | 1736
+|      | Sensei [RAW] Optical RGB     | ?                | 1800
+|      | Rival 300S                   | ?                | 1810
+|      | Rival 105                    | ?                | 1814
+|      | Rival 106                    | ?                | 1816
+|      | Rival 3                      | ?                | 1824
+|      | Sensei [RAW] Optical v2      | ?                | 1826
+|      | Prime+                       | ?                | 182C
+|      | Prime                        | ?                | 182E
+|      | Rival 3 Wireless             | ?                | 1830
+|      | Sensei Ten                   | ?                | 1832
+|      | Sensei Ten Neon Rider        | ?                | 1834
+|      | Aerox 3                      | ?                | 1836
+|      | Aerox 3 Wireless             | ?                | 1838
+|      | Aerox 3 Wireless             | ?                | 183A
+|      | Rival 3                      | ?                | 184C
 
 
 ## Device owners
