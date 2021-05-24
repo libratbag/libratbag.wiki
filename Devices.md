@@ -185,6 +185,7 @@ can not support those devices in libratbag.
 | Logitech G903                         | [@FFY00](https://github.com/FFY00)     |
 | Logitech G915                         | [@FFY00](https://github.com/FFY00)     |
 | Logitech G Pro Wireless               | [@FFY00](https://github.com/FFY00)     |
+| Logitech G Pro Wireless Suplerlight   | [@FFY00](https://github.com/FFY00)     |
 | Logitech M325c                        | [@FFY00](https://github.com/FFY00)     |
 | Logitech M570                         | [@FFY00](https://github.com/FFY00)     |
 | Logitech M705                         | [@FFY00](https://github.com/FFY00)     |
@@ -202,3 +203,4 @@ can not support those devices in libratbag.
 | Roccat Kone XTD                       | [@whot](https://github.com/whot)       |
 | Steelseries Rival 310                 | [@FFY00](https://github.com/FFY00)     |
 | Steelseries Sensei 310                | [@phomes](https://github.com/phomes)   |
+| openinput Rival 310                   | [@FFY00](https://github.com/FFY00) / [@perigoso](https://github.com/perigoso) |
