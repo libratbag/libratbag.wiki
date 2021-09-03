@@ -51,7 +51,7 @@ These mice are listed as supported by LGS. This suggests onboard profiles and pr
 | 2016 | G403 Wireless                  | 2.0    | c081 |
 | 2016 | G403                           | 2.0    | c082 |
 | 2016 | G Pro                          | 2.0    | c085 |
-| 2017 | G102/G203                      | 2.0    | c084 |
+| 2017 | G102/[[G203\|G203]]            | 2.0    | c084 |
 | 2017 | G603                           | 2.0    | b01c + c081 |
 | 2017 | G903                           | 2.0    | c086 + c081 |
 | 2017 | G703                           | 2.0    | c087 |
