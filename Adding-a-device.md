@@ -33,3 +33,13 @@ If the device doesn't use an existing protocol that libratbag already supports, 
 
 You can use **Wireshark** to capture raw USB traffic.
 https://wiki.wireshark.org/CaptureSetup/USB
+
+Other useful USB capturing software:
+
+**USBPcap**
+https://desowin.org/usbpcap/
+
+**USBlyzer**
+https://www.usblyzer.com/
+
+Note: you should not try to reverse engineer the protocol if there is a EULA explicitly mentioning that you can not reverse engineer the protocol.
