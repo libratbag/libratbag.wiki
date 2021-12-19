@@ -204,3 +204,4 @@ can not support those devices in libratbag.
 | Steelseries Rival 310                 | [@FFY00](https://github.com/FFY00)     |
 | Steelseries Sensei 310                | [@phomes](https://github.com/phomes)   |
 | openinput Rival 310                   | [@FFY00](https://github.com/FFY00) / [@perigoso](https://github.com/perigoso) |
+| DELUX M625                 | [@SPRATAY](https://github.com/SPRATAY)     |
