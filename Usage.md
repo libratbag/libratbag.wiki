@@ -8,6 +8,8 @@ Only one process can own the D-Bus interface, so to start a new ratbagd, you nee
 ```
 > sudo killall ratbagd # kill any current running daemons
 > sudo /usr/local/bin/ratbagd --verbose
+or 
+> sudo /usr/sbin/ratbagd --verbose
 ```
 ratbagd is now available via D-Bus, you can use either `ratbagctl` or Piper to interact with it.
 
