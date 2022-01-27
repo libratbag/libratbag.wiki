@@ -185,7 +185,7 @@ can not support those devices in libratbag.
 | Logitech G903                         | [@FFY00](https://github.com/FFY00)     |
 | Logitech G915                         | [@FFY00](https://github.com/FFY00)     |
 | Logitech G Pro Wireless               | [@FFY00](https://github.com/FFY00)     |
-| Logitech G Pro Wireless Suplerlight   | [@FFY00](https://github.com/FFY00)     |
+| Logitech G Pro Wireless Superlight    | [@FFY00](https://github.com/FFY00)     |
 | Logitech M325c                        | [@FFY00](https://github.com/FFY00)     |
 | Logitech M570                         | [@FFY00](https://github.com/FFY00)     |
 | Logitech M705                         | [@FFY00](https://github.com/FFY00)     |
