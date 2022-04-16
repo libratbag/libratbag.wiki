@@ -8,6 +8,16 @@ Please don't file a bug asking for a 'random' device to be added. What you are a
 
 If you want a device to be added, it depends on **your** efforts because it may require reverse-engineering the driver. Start at [[Developers]] and go down the rabbit hole from there.
 
+## How does libratbag work
+Libratbag is merely a configuration tool for customizing the mouse/keyboard, the actual config is stored on the onboard microcontroller memory. Once the configurations are written, libratbag is no longer needed and can close itself.
+
+Let's look at Logitech g502 mouse, the mouse implement the ability to configure the LED, button, sensitivity etc.
+The configurations stored on the onboard memory of the microcontroller.
+To set the configurations, we send HID++ 2.0 commands to the microcontroller, the HID++ 2.0 is a protocol designed by Logitech for communicating special features of the USB-HID protocol.
+libratbag provides an open source implementation of the HID++ 2.0 protocol, and a simple CLI interface to send commands to the mouse.
+Most of the manufacturer share a similar concept of a microcontroller on board the mouse that is configured using some kind of protocol,
+most manufacturers implement their own protocol.
+
 ## Building and installing libratbag
 See [[Building from source|Building-from-source]] for a comprehensive step-by-step guide.
 
