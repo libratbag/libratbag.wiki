@@ -55,7 +55,7 @@ These mice are listed as supported by LGS. This suggests onboard profiles and pr
 | 2017 | G603                           | 2.0    | b01c + c081 |
 | 2017 | G903                           | 2.0    | c086 + c081 |
 | 2017 | G703                           | 2.0    | c087 |
-| 2018 | G Pro Wireles                  | 2.0    | c539 + c088 |
+| 2018 | G Pro Wireless                 | 2.0    | c539 + c088 |
 
 #### Other
 
