@@ -9,7 +9,7 @@ The *libratbag* project uses the [meson build system](http://mesonbuild.com) whi
 To compile *libratbag* you will need the following dependencies, apart from the build system:
   - [swig](http://www.swig.org)
   - [GLib](https://wiki.gnome.org/Projects/GLib)
-  - [JsonGlib](https://wiki.gnome.org/Projects/JsonGlib)
+  - [JSON-GLib](https://wiki.gnome.org/Projects/JsonGlib)
   - [libudev.so](https://www.github.com/systemd/systemd) (provided by systemd; note that we only depend on this shared library, not on systemd itself)
   - [libunistring](http://www.gnu.org/software/libunistring)
   - [Python](http://www.python.org)
