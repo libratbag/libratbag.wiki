@@ -39,7 +39,7 @@ Other useful USB capturing software:
 **USBPcap**
 https://desowin.org/usbpcap/
 
-**USBlyzer**
-https://www.usblyzer.com/
+~~**USBlyzer**~~
+~~https://www.usblyzer.com/~~ (Website no longer active/has been redirected to online gambling site)
 
 Note: you should not try to reverse engineer the protocol if there is a EULA explicitly mentioning that you can not reverse engineer the protocol.
