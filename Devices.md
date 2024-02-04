@@ -119,7 +119,7 @@ can not support those devices in libratbag.
 |      | Rival 100                    | ?                | 170A
 |      | Dota 2 (retail)              | ?                | 170B
 |      | Dota 2 (Lenovo)              | ?                | 170C
-|      | Rival 500                    | ?                | 170E
+| 2016 | Rival 500                    | ?                | 170E
 |      | Rival 300                    | ?                | 1710
 |      | Fallout® 4                   | ?                | 1712
 |      | Predator Gaming Mouse        | ?                | 1714
