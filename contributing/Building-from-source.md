@@ -25,6 +25,10 @@ You will also need some other dependencies if you want to run the test suite:
   - [lxml](https://lxml.de)
   - [valgrind](http://valgrind.org)
 
+```
+sudo apt install cmake libudev-dev libevdev-dev libsystemd-dev libglib2.0-dev libjson-glib-dev libunistring-dev check valgrind swig
+```
+
 ## Compiling
 
 Run the following commands to clone *libratbag* and initialize the build:
