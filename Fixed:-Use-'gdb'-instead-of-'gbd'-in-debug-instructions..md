@@ -16,11 +16,11 @@ Below has two methods for building / debugging:
 > Code needs to run with higher privileges. Running vscode with sudo or as root is bad for whole host of security reasons. 
 > Below grants the debugger special permission via `pkexec`. 
 
-In `.vscode` folder create a file `gbd`  (path should be `.vscode/gbd`) with the following:
+In `.vscode` folder create a file `gdb`  (path should be `.vscode/gdb`) with the following:
 ```bash
 pkexec /usr/bin/gdb "$@"
 ```
-make sure to `chmod` the file with run/execute  capabilities example config  `chmod 777 gbd`. 
+make sure to `chmod` the file with run/execute  capabilities example config  `chmod 777 gdb`. 
 ## Tasks config
 create task file `.vscode/tasks.json` and place the following
 ```json
