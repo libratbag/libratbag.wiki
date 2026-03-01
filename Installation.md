@@ -8,5 +8,3 @@ If using a non-root user, this user must be added to the games group.
 No further configuration appears to be required if the desktop profile is used and the dbus flag enabled globally.
 Make sure that dbus is set on run level default or that the service is started.
 [D-Bus](https://wiki.gentoo.org/wiki/D-Bus)
-
-69
